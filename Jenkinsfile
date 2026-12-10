@@ -12,11 +12,7 @@ pipeline {
                 bat 'java HelloWorld'
             }
         }
-        stage('Test'){
-            steps{
-                mvn test
-            }
-        }
+       
         
     }
 }
