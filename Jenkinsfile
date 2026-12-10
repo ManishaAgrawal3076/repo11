@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Compile') {
             steps {
-                bat 'javac HelloWorld.java'
+                bat 'javac --release 21 HelloWorld.java'
             }
         }
         stage('Run'){
